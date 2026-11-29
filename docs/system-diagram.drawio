@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="pwd--Z0xNuaK2f4-NlLE">
-    <mxGraphModel dx="2475" dy="999" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2210" dy="836" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -64,7 +64,7 @@
         <mxCell id="NMll64xBOykE9F-mJM95-39" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="Enter exam name and date" vertex="1">
           <mxGeometry height="60" width="120" x="450" y="220" as="geometry" />
         </mxCell>
-        <mxCell id="NMll64xBOykE9F-mJM95-40" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Valid date?" vertex="1">
+        <mxCell id="NMll64xBOykE9F-mJM95-40" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="Valid future date?" vertex="1">
           <mxGeometry height="80" width="170" x="425" y="330" as="geometry" />
         </mxCell>
         <mxCell id="NMll64xBOykE9F-mJM95-55" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="">
@@ -165,7 +165,7 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="NMll64xBOykE9F-mJM95-80" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Close" vertex="1">
+        <mxCell id="NMll64xBOykE9F-mJM95-80" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Quit" vertex="1">
           <mxGeometry height="80" width="120" x="10" y="330" as="geometry" />
         </mxCell>
         <mxCell id="NMll64xBOykE9F-mJM95-83" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.215;exitY=0.725;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.026;entryY=0.144;entryDx=0;entryDy=0;entryPerimeter=0;" target="NMll64xBOykE9F-mJM95-78" value="">
@@ -288,16 +288,61 @@
           <mxGeometry height="60" width="120" x="-520" y="550" as="geometry" />
         </mxCell>
         <mxCell id="NMll64xBOykE9F-mJM95-109" edge="1" parent="1" source="NMll64xBOykE9F-mJM95-108" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="NMll64xBOykE9F-mJM95-2" value="">
-          <mxGeometry height="50" relative="1" width="50" x="-0.6148" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="-0.605" as="geometry">
             <Array as="points">
-              <mxPoint x="-570" y="160" />
+              <mxPoint x="-570" y="580" />
+              <mxPoint x="-560" y="200" />
             </Array>
             <mxPoint x="-540" y="575" as="sourcePoint" />
             <mxPoint x="110" y="170" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="NMll64xBOykE9F-mJM95-111" connectable="0" parent="NMll64xBOykE9F-mJM95-109" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Return to menu" vertex="1">
-          <mxGeometry relative="1" x="0.1891" y="1" as="geometry">
+          <mxGeometry relative="1" x="0.2263" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5VPAHh7v1G8qIGjm7YKj-1" edge="1" parent="1" source="NMll64xBOykE9F-mJM95-33" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="480" as="sourcePoint" />
+            <mxPoint x="290" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5VPAHh7v1G8qIGjm7YKj-3" connectable="0" parent="5VPAHh7v1G8qIGjm7YKj-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Delete a course exam" vertex="1">
+          <mxGeometry relative="1" x="-0.216" y="3" as="geometry">
+            <mxPoint x="-6" y="78" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5VPAHh7v1G8qIGjm7YKj-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Delete course exam" vertex="1">
+          <mxGeometry height="60" width="120" x="260.17999999999995" y="910" as="geometry" />
+        </mxCell>
+        <mxCell id="5VPAHh7v1G8qIGjm7YKj-8" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.88;entryY=0.023;entryDx=0;entryDy=0;entryPerimeter=0;" target="NMll64xBOykE9F-mJM95-2" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.7211" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="950" />
+              <mxPoint x="940" y="140" />
+              <mxPoint x="330" y="130" />
+            </Array>
+            <mxPoint x="385.18" y="950" as="sourcePoint" />
+            <mxPoint x="320" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5VPAHh7v1G8qIGjm7YKj-9" connectable="0" parent="5VPAHh7v1G8qIGjm7YKj-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Return to Menu" vertex="1">
+          <mxGeometry relative="1" x="-0.7956" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5VPAHh7v1G8qIGjm7YKj-12" edge="1" parent="1" source="5VPAHh7v1G8qIGjm7YKj-2" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=-15;entryPerimeter=0;" target="NMll64xBOykE9F-mJM95-71" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="910" />
+            </Array>
+            <mxPoint x="700" y="550" as="sourcePoint" />
+            <mxPoint x="750" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5VPAHh7v1G8qIGjm7YKj-13" connectable="0" parent="5VPAHh7v1G8qIGjm7YKj-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;" value="Changes the arraylist of exams" vertex="1">
+          <mxGeometry relative="1" x="-0.6742" y="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
