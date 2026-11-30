@@ -130,7 +130,7 @@ Version 1.0 includes:
 
 ## Demo
 
-Video:
+Video: https://www.youtube.com/watch?v=O5H7JvSH_Ds
 
 ## Documentation
 
